@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#9cdbf3">
+  <title>Our Little Milestone ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="intro-music" src="assets/BEST%20PART.mp3" preload="auto"></audio>
+  <section class="intro is-playing" id="intro" aria-label="Monthsary cassette intro">
+    <div class="intro-content">
+      <p class="intro-kicker">A little something for you</p>
+      <svg class="cassette" id="cassette-player" viewBox="0 0 420 270" role="button" tabindex="0" aria-label="Tap to play Best Part" aria-labelledby="cassette-title">
+        <title id="cassette-title">A pink cassette tape with its reels turning</title>
+        <rect class="cassette-body" x="12" y="12" width="396" height="246" rx="25"/>
+        <rect class="cassette-label" x="34" y="34" width="352" height="81" rx="12"/>
+        <text class="cassette-caption" x="210" y="69" text-anchor="middle">our little love tape</text>
+        <text class="cassette-caption cassette-subcaption" x="210" y="96" text-anchor="middle">SIDE A · PLAYING FOR YOU</text>
+        <rect class="cassette-window" x="52" y="131" width="316" height="94" rx="15"/>
+        <g transform="translate(137 178)">
+          <g class="reel reel--supply">
+            <circle class="reel-disc" r="31"/>
+            <circle class="reel-center" r="9"/>
+            <path class="reel-spoke" d="M0-12v-12 M10 6l12 12 M-10 6l-12 12"/>
+          </g>
+        </g>
+        <g transform="translate(283 178)">
+          <g class="reel reel--takeup">
+            <circle class="reel-disc" r="31"/>
+            <circle class="reel-center" r="9"/>
+            <path class="reel-spoke" d="M0-12v-12 M10 6l12 12 M-10 6l-12 12"/>
+          </g>
+        </g>
+        <path d="M168 178h84l-13 25h-58z" fill="#d2c8bc"/>
+        <circle cx="56" cy="57" r="5" fill="#fff8f1"/>
+        <circle cx="364" cy="57" r="5" fill="#fff8f1"/>
+      </svg>
+      <button class="intro-play-button" id="intro-play-button" type="button">Tap to play ♡</button>
+    </div>
+    <button class="skip-button" id="skip-intro" type="button">Skip intro</button>
+  </section>
+
+  <main id="main-content" aria-label="Second part" aria-hidden="true">
+    <section class="icon-menu" id="icon-menu" aria-label="Choose an icon">
+      <div class="menu-content">
+        <h1 class="menu-heading">Please tap each icon to open a surprise!</h1>
+        <nav class="icon-list" aria-label="Monthsary sections">
+          <button class="part-icon" type="button" data-open-part="puzzle-page" aria-label="Puzzle" title="Puzzle">
+            <svg class="sketch-icon" viewBox="0 0 64 64" aria-hidden="true">
+              <g class="sketch-echo" transform="translate(1 1)">
+                <path d="M15 15h11c-2-5 1-9 6-9s8 4 6 9h11v13c-5-2-9 1-8 5 .5 3 3 5 8 3v13H36c2-5-1-9-5-8-3 1-5 4-4 8H15V37c5 2 9-1 8-5-.5-3-3-5-8-3V15z"/>
+              </g>
+              <path d="M15 15h11c-2-5 1-9 6-9s8 4 6 9h11v13c-5-2-9 1-8 5 .5 3 3 5 8 3v13H36c2-5-1-9-5-8-3 1-5 4-4 8H15V37c5 2 9-1 8-5-.5-3-3-5-8-3V15z"/>
+            </svg>
+          </button>
+          <a class="part-icon" href="https://open.spotify.com/playlist/2bZDF90sYxOIJTFR276TSC?si=8bcc099e1a334db4" aria-label="Open the music playlist on Spotify" title="Music">
+            <svg class="sketch-icon" viewBox="0 0 64 64" aria-hidden="true">
+              <g class="sketch-echo" transform="translate(1 1)">
+                <path d="M13 35v-7a19 19 0 0 1 38 0v7"/>
+                <path d="M13 34h7v15h-3a4 4 0 0 1-4-4z"/>
+                <path d="M44 34h7v11a4 4 0 0 1-4 4h-3z"/>
+                <path d="M20 50c2 4 6 6 12 6h3"/>
+              </g>
+              <path d="M13 35v-7a19 19 0 0 1 38 0v7"/>
+              <path d="M13 34h7v15h-3a4 4 0 0 1-4-4z"/>
+              <path d="M44 34h7v11a4 4 0 0 1-4 4h-3z"/>
+              <path d="M20 50c2 4 6 6 12 6h3"/>
+            </svg>
+          </a>
+          <a class="part-icon" href="https://mydigitalbouquet.com/b/EUVTZWhvLK" aria-label="Open the flower surprise" title="Flowers">
+            <svg class="sketch-icon" viewBox="0 0 64 64" aria-hidden="true">
+              <g class="sketch-echo" transform="translate(1 1)">
+                <ellipse cx="32" cy="16" rx="5" ry="8"/>
+                <ellipse cx="42" cy="25" rx="5" ry="8" transform="rotate(55 42 25)"/>
+                <ellipse cx="38" cy="37" rx="5" ry="8" transform="rotate(130 38 37)"/>
+                <ellipse cx="25" cy="37" rx="5" ry="8" transform="rotate(45 25 37)"/>
+                <ellipse cx="22" cy="24" rx="5" ry="8" transform="rotate(-55 22 24)"/>
+                <circle cx="32" cy="28" r="4"/>
+                <path d="M32 32c-1 9-1 16 0 24M31 44c-7-7-12-6-15-2 4 6 9 7 15 2zM32 49c5-7 11-8 15-5-2 6-7 9-15 5z"/>
+              </g>
+              <ellipse cx="32" cy="16" rx="5" ry="8"/>
+              <ellipse cx="42" cy="25" rx="5" ry="8" transform="rotate(55 42 25)"/>
+              <ellipse cx="38" cy="37" rx="5" ry="8" transform="rotate(130 38 37)"/>
+              <ellipse cx="25" cy="37" rx="5" ry="8" transform="rotate(45 25 37)"/>
+              <ellipse cx="22" cy="24" rx="5" ry="8" transform="rotate(-55 22 24)"/>
+              <circle cx="32" cy="28" r="4"/>
+              <path d="M32 32c-1 9-1 16 0 24M31 44c-7-7-12-6-15-2 4 6 9 7 15 2zM32 49c5-7 11-8 15-5-2 6-7 9-15 5z"/>
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="blank-part puzzle-page" id="puzzle-page" aria-label="Picture puzzle" aria-hidden="true" hidden>
+      <button class="back-to-menu" type="button" data-back-to-menu aria-label="Back to icons">←</button>
+      <button class="secret-skip" id="skip-puzzle" type="button" aria-label="Secret button: skip the puzzle" title="A little shortcut">♡</button>
+      <div class="puzzle-content">
+        <p class="puzzle-kicker">A little 4 × 4 picture puzzle</p>
+        <h2 class="puzzle-heading">Put us back together</h2>
+        <p class="puzzle-status" id="puzzle-status" aria-live="polite">Tap two pieces to swap them, or drag a piece into place.</p>
+        <div class="puzzle-board" id="puzzle-board" role="group" aria-label="Sixteen-piece photo puzzle"></div>
+        <button class="puzzle-shuffle" id="puzzle-shuffle" type="button">Shuffle the pieces</button>
+      </div>
+    </section>
+    <section class="blank-part envelope-page" id="puzzle-envelope-page" aria-label="Your surprise envelope" aria-hidden="true" hidden>
+      <button class="back-to-menu" type="button" data-back-to-menu aria-label="Back to icons">←</button>
+      <div class="envelope-card">
+        <p class="puzzle-kicker">A little surprise for you</p>
+        <h2 class="envelope-heading">Something lovely is inside ♡</h2>
+        <button class="envelope-button" id="open-envelope" type="button" aria-label="Open your envelope">
+          <span class="envelope-letter" aria-hidden="true">♡</span>
+          <span class="envelope-back" aria-hidden="true"></span>
+          <span class="envelope-side envelope-side-left" aria-hidden="true"></span>
+          <span class="envelope-side envelope-side-right" aria-hidden="true"></span>
+          <span class="envelope-bottom" aria-hidden="true"></span>
+          <span class="envelope-flap" aria-hidden="true"><span class="envelope-seal">♡</span></span>
+        </button>
+        <p class="envelope-hint">Tap the envelope to open it</p>
+      </div>
+    </section>
+    <section class="blank-part completion-page" id="puzzle-complete-page" aria-label="Completed puzzle" aria-hidden="true" hidden>
+      <button class="back-to-menu" type="button" data-back-to-menu aria-label="Back to icons">←</button>
+      <div class="book-stage">
+        <div class="book-turner" id="book-turner">
+          <article class="book-leaf book-leaf--photo" id="book-photo-page" aria-label="Our picture">
+            <p class="puzzle-kicker">You did it!</p>
+            <h2 class="book-heading">Look at us, all together ♡</h2>
+            <img class="book-photo" src="assets/babu.jpeg" alt="Our completed photo puzzle">
+            <p class="book-caption">One of my favorite little memories.</p>
+            <button class="page-turn" id="turn-to-letter" type="button">Turn the page <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="book-leaf book-leaf--letter" id="book-letter-page" aria-label="A letter for you" aria-hidden="true" inert>
+            <p class="puzzle-kicker">A little letter for you</p>
+            <h2 class="book-heading">YAYYY!</h2>
+            <p class="book-letter-text">You have finally completed all my gifts for you. I hope you enjoy celebrating our monthsary, even though it is only online. But don't worry loloobin, personal na natin i-celebrate yan, mahal.</p>
+            <p class="book-letter-text">Mahal ko, wala man po me sa tabi mo, lagi mong tandaan na andito lang po ako lagi para sa'yo. Even if madami tayong arguments and misunderstandings, I'm still here as your kakampi. I'm right here para saluhin ka sa times na napapagod ikaw or magulo po ang isip mo. Lagi ko naman sinasabi sayo diba? Ako po ang bahala.</p>
+            <p class="book-letter-text">Wife, I'm so lucky to have a wife like you. You're caring, beautiful, thoughtful, and kind. You deserve all the good things in life. Ang sweet, soft, clingy, baby, at kulit side ko ay para sayo lang.</p>
+            <p class="book-letter-text book-signature">Mahal na mahal kita, baby ko. Happy Monthsary, mahal ko!</p>
+            <button class="page-turn" id="turn-to-photo" type="button"><span aria-hidden="true">←</span> Back to our picture</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const intro = document.getElementById("intro");
+      const main = document.getElementById("main-content");
+      const skipButton = document.getElementById("skip-intro");
+      const introMusic = document.getElementById("intro-music");
+      const cassettePlayer = document.getElementById("cassette-player");
+      const introPlayButton = document.getElementById("intro-play-button");
+      const iconMenu = document.getElementById("icon-menu");
+      const puzzleBoard = document.getElementById("puzzle-board");
+      const puzzleStatus = document.getElementById("puzzle-status");
+      const envelopeButton = document.getElementById("open-envelope");
+      const bookTurner = document.getElementById("book-turner");
+      const bookPhotoPage = document.getElementById("book-photo-page");
+      const bookLetterPage = document.getElementById("book-letter-page");
+      const turnToLetterButton = document.getElementById("turn-to-letter");
+      const turnToPhotoButton = document.getElementById("turn-to-photo");
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const puzzleSize = 4;
+      const svgNamespace = "http://www.w3.org/2000/svg";
+      let puzzlePieces = [];
+      let horizontalEdges = [];
+      let verticalEdges = [];
+      let selectedPosition = null;
+      let completionTimer;
+      let envelopeTimer;
+      let revealTimer;
+
+      function stopIntroMusic() {
+        introMusic.pause();
+        introMusic.currentTime = 82.25;
+      }
+
+      function startIntroMusic() {
+        introMusic.currentTime = 82.25;
+        introMusic.play().catch(function () {});
+      }
+
+      introMusic.addEventListener("timeupdate", function () {
+        if (introMusic.currentTime >= 89.0) {
+          stopIntroMusic();
+        }
+      });
+
+      introMusic.addEventListener("loadedmetadata", startIntroMusic);
+      if (introMusic.readyState >= 1) {
+        startIntroMusic();
+      }
+
+      document.addEventListener("pointerdown", function startOnInteraction() {
+        if (!intro.classList.contains("is-leaving") && introMusic.paused) {
+          startIntroMusic();
+        }
+        document.removeEventListener("pointerdown", startOnInteraction);
+      }, { once: true });
+
+      intro.addEventListener("pointerdown", function () {
+        if (introMusic.paused) {
+          startIntroMusic();
+        }
+      });
+      intro.addEventListener("keydown", function () {
+        if (introMusic.paused) {
+          startIntroMusic();
+        }
+      });
+      cassettePlayer.addEventListener("click", function () {
+        startIntroMusic();
+        introPlayButton.textContent = "Playing our little love song ♡";
+      });
+      cassettePlayer.addEventListener("keydown", function (event) {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          startIntroMusic();
+          introPlayButton.textContent = "Playing our little love song ♡";
+        }
+      });
+      introPlayButton.addEventListener("click", function () {
+        startIntroMusic();
+        introPlayButton.textContent = "Playing our little love song ♡";
+      });
+
+      function revealWebsite() {
+        window.clearTimeout(revealTimer);
+        intro.classList.remove("is-playing");
+        intro.classList.add("is-stopping");
+        window.setTimeout(function () {
+          intro.classList.add("is-leaving");
+          main.classList.add("is-visible");
+          main.setAttribute("aria-hidden", "false");
+        }, reducedMotion ? 0 : 650);
+      }
+
+      function showPart(partId) {
+        const showMenu = !partId;
+        iconMenu.hidden = !showMenu;
+        iconMenu.setAttribute("aria-hidden", String(!showMenu));
+        document.querySelectorAll(".blank-part").forEach(function (part) {
+          const isSelected = part.id === partId;
+          part.hidden = !isSelected;
+          part.setAttribute("aria-hidden", String(!isSelected));
+        });
+        if (partId === "puzzle-envelope-page") {
+          envelopeButton.disabled = false;
+          envelopeButton.classList.remove("is-opening");
+        }
+        if (partId === "puzzle-complete-page") {
+          setBookFlipped(false);
+        }
+      }
+
+      function setBookFlipped(isFlipped) {
+        bookTurner.classList.toggle("is-flipped", isFlipped);
+        bookPhotoPage.setAttribute("aria-hidden", String(isFlipped));
+        bookLetterPage.setAttribute("aria-hidden", String(!isFlipped));
+        if (isFlipped) {
+          bookPhotoPage.setAttribute("inert", "");
+          bookLetterPage.removeAttribute("inert");
+        } else {
+          bookPhotoPage.removeAttribute("inert");
+          bookLetterPage.setAttribute("inert", "");
+        }
+      }
+
+      function isPuzzleSolved() {
+        return puzzlePieces.every(function (piece, position) {
+          return piece === position;
+        });
+      }
+
+      function createPuzzlePath(piece, normalized) {
+        const row = Math.floor(piece / puzzleSize);
+        const column = piece % puzzleSize;
+        const top = row === 0 ? 0 : -verticalEdges[row - 1][column];
+        const right = column === puzzleSize - 1 ? 0 : horizontalEdges[row][column];
+        const bottom = row === puzzleSize - 1 ? 0 : verticalEdges[row][column];
+        const left = column === 0 ? 0 : -horizontalEdges[row][column - 1];
+        const x = function (value) {
+          return normalized ? (value / 140).toFixed(4) : String(value);
+        };
+        const y = function (value) {
+          return normalized ? (value / 105).toFixed(4) : String(value);
+        };
+        let path = "M " + x(20) + " " + y(15) + " H " + x(52);
+
+        if (top > 0) {
+          path += " C " + x(52) + " " + y(7) + " " + x(58) + " " + y(0) + " " + x(70) + " " + y(0) +
+            " C " + x(82) + " " + y(0) + " " + x(88) + " " + y(7) + " " + x(88) + " " + y(15);
+        } else if (top < 0) {
+          path += " C " + x(52) + " " + y(22) + " " + x(58) + " " + y(30) + " " + x(70) + " " + y(30) +
+            " C " + x(82) + " " + y(30) + " " + x(88) + " " + y(22) + " " + x(88) + " " + y(15);
+        }
+
+        path += " H " + x(120) + " V " + y(39);
+        if (right > 0) {
+          path += " C " + x(128) + " " + y(39) + " " + x(140) + " " + y(45) + " " + x(140) + " " + y(52.5) +
+            " C " + x(140) + " " + y(60) + " " + x(128) + " " + y(66) + " " + x(120) + " " + y(66);
+        } else if (right < 0) {
+          path += " C " + x(112) + " " + y(39) + " " + x(100) + " " + y(45) + " " + x(100) + " " + y(52.5) +
+            " C " + x(100) + " " + y(60) + " " + x(112) + " " + y(66) + " " + x(120) + " " + y(66);
+        }
+
+        path += " V " + y(90) + " H " + x(88);
+        if (bottom > 0) {
+          path += " C " + x(88) + " " + y(98) + " " + x(82) + " " + y(105) + " " + x(70) + " " + y(105) +
+            " C " + x(58) + " " + y(105) + " " + x(52) + " " + y(98) + " " + x(52) + " " + y(90);
+        } else if (bottom < 0) {
+          path += " C " + x(88) + " " + y(82) + " " + x(82) + " " + y(75) + " " + x(70) + " " + y(75) +
+            " C " + x(58) + " " + y(75) + " " + x(52) + " " + y(82) + " " + x(52) + " " + y(90);
+        }
+
+        path += " H " + x(20) + " V " + y(66);
+        if (left > 0) {
+          path += " C " + x(12) + " " + y(66) + " " + x(0) + " " + y(60) + " " + x(0) + " " + y(52.5) +
+            " C " + x(0) + " " + y(45) + " " + x(12) + " " + y(39) + " " + x(20) + " " + y(39);
+        } else if (left < 0) {
+          path += " C " + x(28) + " " + y(66) + " " + x(40) + " " + y(60) + " " + x(40) + " " + y(52.5) +
+            " C " + x(40) + " " + y(45) + " " + x(28) + " " + y(39) + " " + x(20) + " " + y(39);
+        }
+
+        return path + " V " + y(15) + " Z";
+      }
+
+      function renderPuzzle() {
+        puzzleBoard.replaceChildren();
+        const boardWidth = puzzleBoard.clientWidth;
+        const boardHeight = puzzleBoard.clientHeight;
+        if (!boardWidth || !boardHeight) {
+          return;
+        }
+
+        const cellWidth = boardWidth / puzzleSize;
+        const cellHeight = boardHeight / puzzleSize;
+        const tabWidth = cellWidth * .2;
+        const tabHeight = cellHeight * .2;
+        const definitionsSvg = document.createElementNS(svgNamespace, "svg");
+        const definitions = document.createElementNS(svgNamespace, "defs");
+        definitionsSvg.classList.add("puzzle-definitions");
+        definitionsSvg.setAttribute("aria-hidden", "true");
+        definitionsSvg.setAttribute("focusable", "false");
+        definitionsSvg.setAttribute("width", "0");
+        definitionsSvg.setAttribute("height", "0");
+        definitionsSvg.appendChild(definitions);
+        puzzleBoard.appendChild(definitionsSvg);
+
+        puzzlePieces.forEach(function (piece, position) {
+          const button = document.createElement("button");
+          const sourceRow = Math.floor(piece / puzzleSize);
+          const sourceColumn = piece % puzzleSize;
+          const row = Math.floor(position / puzzleSize);
+          const column = position % puzzleSize;
+          const isCorrect = piece === position;
+          const clipId = "puzzle-piece-clip-" + piece;
+          const pathData = createPuzzlePath(piece, false);
+          const clipPath = document.createElementNS(svgNamespace, "clipPath");
+          const clipShape = document.createElementNS(svgNamespace, "path");
+          const art = document.createElementNS(svgNamespace, "svg");
+          const image = document.createElementNS(svgNamespace, "image");
+          const outline = document.createElementNS(svgNamespace, "path");
+
+          clipPath.setAttribute("id", clipId);
+          clipPath.setAttribute("clipPathUnits", "objectBoundingBox");
+          clipShape.setAttribute("d", createPuzzlePath(piece, true));
+          clipPath.appendChild(clipShape);
+          definitions.appendChild(clipPath);
+
+          button.type = "button";
+          button.className = "puzzle-piece";
+          button.draggable = true;
+          button.dataset.position = String(position);
+          button.style.left = (column * cellWidth - tabWidth) + "px";
+          button.style.top = (row * cellHeight - tabHeight) + "px";
+          button.style.width = (cellWidth + tabWidth * 2) + "px";
+          button.style.height = (cellHeight + tabHeight * 2) + "px";
+          button.style.zIndex = selectedPosition === position ? "100" : String(position + 1);
+          button.style.clipPath = "url(#" + clipId + ")";
+          button.style.setProperty("-webkit-clip-path", "url(#" + clipId + ")");
+          button.setAttribute("aria-label", "Puzzle piece " + (position + 1) + (isCorrect ? ", in the correct place." : ". Select to swap."));
+          button.classList.toggle("is-correct", isCorrect);
+          button.classList.toggle("is-selected", selectedPosition === position);
+
+          art.setAttribute("viewBox", "0 0 140 105");
+          art.setAttribute("preserveAspectRatio", "none");
+          art.setAttribute("aria-hidden", "true");
+          image.setAttribute("href", "assets/babu.jpeg");
+          image.setAttribute("x", String(20 - sourceColumn * 100));
+          image.setAttribute("y", String(15 - sourceRow * 75));
+          image.setAttribute("width", "400");
+          image.setAttribute("height", "300");
+          image.setAttribute("preserveAspectRatio", "none");
+          outline.setAttribute("d", pathData);
+          outline.setAttribute("class", "puzzle-piece-outline");
+          art.appendChild(image);
+          art.appendChild(outline);
+          button.appendChild(art);
+
+          button.addEventListener("click", function () {
+            selectPuzzlePiece(position);
+          });
+          button.addEventListener("dragstart", function (event) {
+            event.dataTransfer.setData("text/plain", String(position));
+            event.dataTransfer.effectAllowed = "move";
+          });
+          button.addEventListener("dragover", function (event) {
+            event.preventDefault();
+          });
+          button.addEventListener("drop", function (event) {
+            event.preventDefault();
+            const fromPosition = Number(event.dataTransfer.getData("text/plain"));
+            if (Number.isInteger(fromPosition) && fromPosition >= 0 && fromPosition < puzzlePieces.length) {
+              swapPuzzlePieces(fromPosition, position);
+            }
+          });
+          puzzleBoard.appendChild(button);
+        });
+      }
+
+      function selectPuzzlePiece(position) {
+        if (selectedPosition === null) {
+          selectedPosition = position;
+          puzzleStatus.textContent = "Piece selected! Now choose another piece to swap.";
+          renderPuzzle();
+          return;
+        }
+
+        if (selectedPosition === position) {
+          selectedPosition = null;
+          puzzleStatus.textContent = "Tap two pieces to swap them, or drag a piece into place.";
+          renderPuzzle();
+          return;
+        }
+
+        swapPuzzlePieces(selectedPosition, position);
+      }
+
+      function swapPuzzlePieces(firstPosition, secondPosition) {
+        if (firstPosition === secondPosition) {
+          return;
+        }
+
+        const firstPiece = puzzlePieces[firstPosition];
+        puzzlePieces[firstPosition] = puzzlePieces[secondPosition];
+        puzzlePieces[secondPosition] = firstPiece;
+        selectedPosition = null;
+        renderPuzzle();
+
+        if (isPuzzleSolved()) {
+          puzzleStatus.textContent = "You did it! A little envelope is waiting for you…";
+          puzzleBoard.classList.add("is-solved");
+          window.clearTimeout(completionTimer);
+          completionTimer = window.setTimeout(function () {
+            showPart("puzzle-envelope-page");
+          }, 900);
+        } else {
+          puzzleStatus.textContent = "Nice! Keep going until the picture is complete.";
+        }
+      }
+
+      function shufflePuzzle() {
+        window.clearTimeout(completionTimer);
+        window.clearTimeout(envelopeTimer);
+        horizontalEdges = Array.from({ length: puzzleSize }, function () {
+          return Array.from({ length: puzzleSize - 1 }, function () {
+            return Math.random() < .5 ? 1 : -1;
+          });
+        });
+        verticalEdges = Array.from({ length: puzzleSize - 1 }, function () {
+          return Array.from({ length: puzzleSize }, function () {
+            return Math.random() < .5 ? 1 : -1;
+          });
+        });
+        puzzlePieces = Array.from({ length: puzzleSize * puzzleSize }, function (_, index) {
+          return index;
+        });
+
+        for (let index = puzzlePieces.length - 1; index > 0; index -= 1) {
+          const randomIndex = Math.floor(Math.random() * (index + 1));
+          const piece = puzzlePieces[index];
+          puzzlePieces[index] = puzzlePieces[randomIndex];
+          puzzlePieces[randomIndex] = piece;
+        }
+
+        if (isPuzzleSolved()) {
+          puzzlePieces[0] = 1;
+          puzzlePieces[1] = 0;
+        }
+
+        selectedPosition = null;
+        puzzleBoard.classList.remove("is-solved");
+        puzzleStatus.textContent = "Tap two pieces to swap them, or drag a piece into place.";
+        renderPuzzle();
+      }
+
+      skipButton.addEventListener("click", function () {
+        stopIntroMusic();
+        revealWebsite();
+      });
+      document.querySelectorAll("[data-open-part]").forEach(function (button) {
+        button.addEventListener("click", function () {
+          showPart(button.dataset.openPart);
+          if (button.dataset.openPart === "puzzle-page") {
+            shufflePuzzle();
+          }
+        });
+      });
+
+      document.querySelectorAll("[data-back-to-menu]").forEach(function (button) {
+        button.addEventListener("click", function () {
+          window.clearTimeout(completionTimer);
+          window.clearTimeout(envelopeTimer);
+          showPart(null);
+        });
+      });
+
+      document.getElementById("puzzle-shuffle").addEventListener("click", shufflePuzzle);
+      document.getElementById("skip-puzzle").addEventListener("click", function () {
+        window.clearTimeout(completionTimer);
+        showPart("puzzle-envelope-page");
+      });
+      turnToLetterButton.addEventListener("click", function () {
+        setBookFlipped(true);
+        turnToPhotoButton.focus();
+      });
+      turnToPhotoButton.addEventListener("click", function () {
+        setBookFlipped(false);
+        turnToLetterButton.focus();
+      });
+      envelopeButton.addEventListener("click", function () {
+        envelopeButton.disabled = true;
+        envelopeButton.classList.add("is-opening");
+        envelopeTimer = window.setTimeout(function () {
+          showPart("puzzle-complete-page");
+        }, reducedMotion ? 0 : 600);
+      });
+      window.addEventListener("resize", function () {
+        if (!document.getElementById("puzzle-page").hidden && puzzlePieces.length) {
+          renderPuzzle();
+        }
+      });
+      revealTimer = window.setTimeout(revealWebsite, reducedMotion ? 250 : 4200);
+    }());
+  </script>
+</body>
+</html>
